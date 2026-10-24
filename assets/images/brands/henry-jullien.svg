@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="100%" height="100%">
+  <g fill="#1A1A1A" text-anchor="middle">
+    <circle cx="110" cy="14" r="5" fill="none" stroke="#C7A98A" stroke-width="1.2"/>
+    <path d="M108 14 L112 14" stroke="#C7A98A" stroke-width="1.2"/>
+    <text x="110" y="38" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="20" letter-spacing="2">HENRY JULLIEN</text>
+    <text x="110" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8.5" fill="#7D7570" letter-spacing="3">PARIS · DEPUIS 1921</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D1421"/>
+      <stop offset="70%" stop-color="#1F0810"/>
+      <stop offset="100%" stop-color="#120409"/>
+    </linearGradient>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF4EB"/>
+      <stop offset="50%" stop-color="#C7A98A"/>
+      <stop offset="100%" stop-color="#805665"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="800" fill="url(#bgGrad4)"/>
+
+  <!-- Minimalist Round Frame Line Art -->
+  <g transform="translate(800, 240)">
+    <circle cx="70" cy="100" r="75" fill="none" stroke="url(#goldSheen)" stroke-width="7"/>
+    <circle cx="250" cy="100" r="75" fill="none" stroke="url(#goldSheen)" stroke-width="7"/>
+    <path d="M 145,95 Q 160,80 175,95" fill="none" stroke="url(#goldSheen)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -5,95 L -45,90" fill="none" stroke="url(#goldSheen)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 325,95 L 365,90" fill="none" stroke="url(#goldSheen)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <text x="960" y="550" font-family="'Cormorant Garamond', Georgia, serif" font-size="44" fill="#F6F1E9" letter-spacing="12" text-anchor="middle" font-weight="400">THE ATELIER COLLECTION</text>
+  <text x="960" y="595" font-family="'Montserrat', sans-serif" font-size="14" fill="#C7A98A" letter-spacing="8" text-anchor="middle">BESPOKE FRAMES TAILORED TO PERFECTION</text>
+</svg>
