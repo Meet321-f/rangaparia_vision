@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="menBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222831"/>
+      <stop offset="70%" stop-color="#393E46"/>
+      <stop offset="100%" stop-color="#4A1827"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EBE8"/>
+      <stop offset="100%" stop-color="#C7A98A"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#menBg)"/>
+  <circle cx="250" cy="270" r="180" fill="none" stroke="#C7A98A" stroke-width="1" opacity="0.3"/>
+  <g transform="translate(100, 220)">
+    <!-- Square Browline Spectacles -->
+    <rect x="20" y="20" width="110" height="70" rx="15" fill="none" stroke="url(#gold)" stroke-width="6"/>
+    <rect x="170" y="20" width="110" height="70" rx="15" fill="none" stroke="url(#gold)" stroke-width="6"/>
+    <path d="M 130,45 Q 150,30 170,45" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M 20,35 L -10,32" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M 280,35 L 310,32" stroke="url(#gold)" stroke-width="5"/>
+  </g>
+  <text x="250" y="440" font-family="'Cormorant Garamond', Georgia, serif" font-size="32" fill="#F6F1E9" letter-spacing="6" text-anchor="middle" font-weight="600">MEN'S EYEWEAR</text>
+  <text x="250" y="475" font-family="'Montserrat', sans-serif" font-size="12" fill="#C7A98A" letter-spacing="4" text-anchor="middle">PRECISION CRAFTSMANSHIP</text>
+</svg>
