@@ -10,6 +10,8 @@ Rangparia Vision is a luxury eyewear and optometry storefront for Rangparia Opti
 - Admin tools for products, inventory, orders, appointments, brands, banners, and offers
 - Responsive storefront with Supabase-backed data
 
+**Demo Lnk** : https://rangparia-vision-meet.netlify.app/
+
 ## Technology
 
 - React 19, TypeScript, Vite 8, and Tailwind CSS
